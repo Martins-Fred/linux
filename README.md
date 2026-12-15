@@ -1,2 +1,3 @@
 # linux
-Linux and system administration.
+
+I'm learning Linux and system administration.
